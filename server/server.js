@@ -22,8 +22,9 @@ const io = socketIo(server, {
         origin: [
             "http://localhost:5173",
             "http://127.0.0.1:5173",
-            "http://localhost:3000"
-        ], // Restrict to known frontend origins
+            "http://localhost:3000",
+            process.env.CLIENT_URL
+        ].filter(Boolean), // Restrict to known frontend origins
         methods: ["GET", "POST"]
     }
 });
@@ -54,6 +55,9 @@ const upload = multer({
 });
 
 // Routes
+app.get('/', (req, res) => {
+    res.send('AI Interviewer Server Running');
+});
 
 // Flow A: The Setup - Recruiter Uploads Resume
 app.post('/api/upload', upload.single('resume'), async (req, res) => {
