@@ -159,5 +159,5 @@ The system automatically rotates through free AI models if rate limited:
 MIT License - See [LICENSE](LICENSE) for details.
 
 ---
-
+This Project helps you to build confidence and make actual interview much easier.
 Built with ❤️ using React, Node.js, and AI .
