@@ -160,4 +160,4 @@ MIT License - See [LICENSE](LICENSE) for details.
 
 ---
 
-Built with ❤️ using React, Node.js, and AI
+Built with ❤️ using React, Node.js, and AI .
