@@ -9,7 +9,7 @@ An AI-powered interview platform that conducts automated technical interviews wi
 - **🎤 Speech Recognition** - Browser-native Web Speech API for real-time transcription
 - **🤖 AI Interviewer** - Generates contextual questions based on resume and conversation
 - **📊 AI Report Generation** - Comprehensive candidate evaluation upon interview termination
-- **🔊 Text-to-Speech** - AI responses are spoken aloud to the candidate
+- **🔊 Text-to-Speech** - AI responses are spoken aloud to the candidate 
 
 ## 🏗️ Tech Stack
 
@@ -44,7 +44,7 @@ minor/
 │   ├── server.js                  # Express + Socket.io server
 │   └── package.json
 │
-└── README.md
+└── README.md  ( ready)
 ```
 
 ## 🚀 Getting Started
